@@ -1,0 +1,324 @@
+/* --- Styles Généraux et Typographie --- */
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f7f7f7;
+    /* Assurez-vous d'importer la police 'Playfair Display' dans votre HTML ou Angular */
+    font-family: 'Playfair Display', serif; 
+    color: #333;
+}
+
+/* --- Section Hero (Bannière d'en-tête) --- */
+
+.hero-section {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    margin-top: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.hero-background {
+    position: absolute;
+    top: -10%;
+    left: -10%;
+    width: 120%;
+    height: 120%;
+    z-index: 0;
+}
+
+.hero-blur-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    filter: blur(10px);
+}
+
+.hero-background::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Couleur d'overlay sombre pour améliorer la lisibilité du titre */
+    background: rgba(44, 95, 45, 0.5); 
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero-title {
+    color: white;
+    font-size: 3rem;
+    font-weight: 700;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+    margin: 0;
+    font-family: 'Playfair Display', serif;
+}
+
+/* --- Conteneur Principal et Barre de Recherche --- */
+
+.especes-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px 40px 20px;
+}
+
+.search-bar {
+    /* Conteneur de la barre de recherche */
+    margin-bottom: 30px;
+    padding: 20px;
+    background: #f0f7f0; /* Fond très clair dans la palette verte */
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e5f0e5;
+}
+
+.search-input {
+    /* Le champ de texte lui-même */
+    width: 100%;
+    padding: 15px 20px;
+    border: 2px solid #a8cfa8; /* Bordure verte claire pour l'harmonie */
+    border-radius: 8px;
+    font-size: 1.05rem;
+    color: #333;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    font-family: 'Playfair Display', serif;
+}
+
+.search-input::placeholder {
+    /* Style du texte d'indication (placeholder) */
+    color: #999;
+    font-style: italic;
+}
+
+.search-input:focus {
+    /* Style lorsqu'il est actif (focus) */
+    border-color: #2c5f2d; /* La couleur dominante pour l'accentuation */
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(44, 95, 45, 0.3); /* Anneau de focus élégant */
+}
+
+
+/* --- Liste des Espèces et Items --- */
+
+.especes-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.espece-item {
+    display: flex;
+    gap: 20px;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-left: 4px solid #2c5f2d; /* Barre verte d'accentuation */
+}
+
+.espece-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+}
+
+.espece-image {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+.espece-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.espece-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.espece-nom {
+    color: #2c5f2d;
+    font-size: 1.5rem;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.espece-type {
+    color: #666;
+    font-size: 1rem;
+    font-style: italic;
+}
+
+/* --- Badges de Statut --- */
+
+.badge {
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+}
+
+.badge-commun {
+    background-color: #4caf50;
+    color: white;
+}
+
+.badge-rare {
+    background-color: #ff9800;
+    color: white;
+}
+
+.badge-menace {
+    background-color: #f44336;
+    color: white;
+}
+
+/* --- Bouton d'Information --- */
+
+.info-button {
+    background: #2c5f2d;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+    font-family: 'Playfair Display', serif;
+    align-self: flex-start;
+}
+
+.info-button:hover {
+    background: #1e4020;
+    transform: scale(1.05);
+}
+
+.info-button:active {
+    transform: scale(0.98);
+}
+
+/* --- Détails (Description) --- */
+
+.espece-details {
+    animation: slideDown 0.3s ease-out;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.espece-description {
+    color: #444;
+    line-height: 1.8;
+    font-size: 0.95rem;
+    margin: 0;
+    text-align: justify;
+}
+
+.espece-dates {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #e0e0e0;
+    flex-wrap: wrap;
+}
+
+.date-info {
+    background: #f0f7f0;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    color: #2c5f2d;
+    font-weight: 500;
+}
+
+/* --- Media Queries (Réactivité) --- */
+
+@media (max-width: 768px) {
+    .hero-section {
+        height: 300px;
+        margin-top: 60px;
+    }
+
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    .especes-container {
+        padding: 40px 15px;
+    }
+
+    .search-bar {
+        padding: 15px; 
+        margin-bottom: 20px;
+    }
+    
+    .search-input {
+        padding: 12px 15px; 
+        font-size: 1rem;
+    }
+    
+    .espece-item {
+        flex-direction: column;
+        padding: 20px;
+    }
+    
+    .espece-image {
+        width: 100%;
+        height: 250px;
+    }
+
+    .espece-header {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .espece-nom {
+        font-size: 1.3rem;
+    }
+
+    .badge {
+        align-self: flex-start;
+    }
+    
+    .espece-dates {
+        flex-direction: column;
+        gap: 10px;
+    }
+}

@@ -1,0 +1,13 @@
+<span><img src="panoramique-ichkel-1-1-1024x431.jpg" alt=""></span>
+
+<ul class="services-list">
+  @for(s of services; track s.id) {
+    <li class="service-item">
+      <h3>{{s.nom}}</h3>
+      <p class="duration">Durée : {{s.duree}}</p>
+      <p class="description">{{s.description}}</p>
+      <p class="price">{{s.prix}} DT / personne</p>
+      <button class="reserve-btn" routerLink="/formulaire">Réserver</button>
+    </li>
+  }
+</ul>

@@ -1,0 +1,56 @@
+<div class="especes-container">
+  <h1>Espèces du Parc National d'Ichkeul</h1>
+  
+  <div class="search-bar">
+    <input 
+      type="text" 
+      placeholder="Rechercher par Nom ou Statut (Ex: Flamant, Rare)" 
+      (input)="filterEspeces($event)"
+      class="search-input"
+    />
+  </div>
+  
+  <ul class="especes-list">
+    @for(e of filteredEspeces; track $index; let i = $index) {
+      <li class="espece-item">
+        <img [src]="e.img" [alt]="e.nom" class="espece-image">
+        <div class="espece-content">
+          <div class="espece-header">
+            <div>
+              <strong class="espece-nom">{{e.nom}}</strong> 
+              <span class="espece-type">({{e.type}})</span>
+            </div>
+            <span class="badge" 
+                  [class.badge-commun]="e.statut === 'Commun'" 
+                  [class.badge-rare]="e.statut === 'Rare'"
+                  [class.badge-menace]="e.statut === 'Menacé'">
+              {{e.statut}}
+            </span>
+          </div>
+          
+          <button (click)="toggleDescription(i)" class="info-button">
+            {{ showDescriptions[i] ? 'Masquer' : 'Plus d\'infos' }}
+          </button>
+          
+          @if(showDescriptions[i]) {
+            <div class="espece-details">
+              <p class="espece-description">{{e.description}}</p>
+              <div class="espece-dates">
+                @if(e.dateDecouverte) {
+                  <span class="date-info">
+                    Découverte: {{e.dateDecouverte | date:'dd/MM/yyyy'}}
+                  </span>
+                }
+                @if(e.dernierObservation) {
+                  <span class="date-info">
+                    Dernière observation: {{e.dernierObservation | date:'dd/MM/yyyy'}}
+                  </span>
+                }
+              </div>
+            </div>
+          }
+        </div>
+      </li>
+    }
+  </ul>
+</div>

@@ -1,0 +1,53 @@
+<span>
+  <img src="panoramique-ichkel-1-1-1024x431.jpg" alt="Vue panoramique du Parc National d'Ichkeul" class="hero-image">
+</span>
+
+<div class="reservation-container">
+  <h1>Réserver une Randonnée Guidée</h1>
+  <p class="subtitle">Planifiez votre aventure au cœur de la nature tunisienne.</p>
+  
+  <form [formGroup]="reservationForm" (ngSubmit)="onSubmit()" class="reservation-form">
+    
+    <div class="form-group">
+      <label for="nom">Nom complet <span class="required">*</span></label>
+      <input type="text" id="nom" formControlName="nom" placeholder="Votre nom et prénom">
+    </div>
+    
+    <div class="form-group">
+      <label for="tel">Téléphone <span class="required">*</span></label>
+      <input type="tel" id="tel" formControlName="tel" placeholder="Ex: 55123456">
+    </div>
+
+    <div class="form-group">
+      <label for="email">Adresse Email <span class="required">*</span></label>
+      <input type="email" id="email" formControlName="email" placeholder="exemple@domaine.com">
+    </div>
+    
+    <div class="form-group">
+      <label for="randonnee">Type de randonnée <span class="required">*</span></label>
+      <select id="randonnee" formControlName="randonnee">
+        <option value="">Choisissez une randonnée</option>
+        <option value="guidee">Randonnée Guidée - 25 DT</option>
+        <option value="nature">Randonnée Nature - 15 DT</option>
+        <option value="aventure">Randonnée Aventure - 35 DT</option>
+        <option value="ornithologique">Observation Ornithologique - 40 DT</option>
+        <option value="photo">Visite Photographique - 30 DT</option>
+        <option value="coucher">Randonnée au Coucher du Soleil - 28 DT</option>
+      </select>
+    </div>
+    
+    <div class="form-group">
+      <label for="date">Date souhaitée <span class="required">*</span></label>
+      <input type="date" id="date" formControlName="date">
+    </div>
+    
+    <div class="form-group">
+      <label for="personnes">Nombre de personnes (1-20) <span class="required">*</span></label>
+      <input type="number" id="personnes" formControlName="personnes" min="1" max="20" >
+    </div>
+    
+    <button type="submit" class="submit-btn" [disabled]="reservationForm.invalid">
+      Confirmer la réservation
+    </button>
+  </form>
+</div>

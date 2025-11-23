@@ -1,0 +1,25 @@
+<span><img src="panoramique-ichkel-1-1-1024x431.jpg" alt=""></span>
+
+<div class="carousel-container">
+  <h1>Galerie du Parc National d'Ichkeul</h1>
+  
+  <div class="carousel">
+    <button class="carousel-btn prev" (click)="previousImage()">‹</button>
+    
+    <div class="carousel-image">
+      <img [src]="images[currentIndex].src" [alt]="images[currentIndex].alt">
+    </div>
+    
+    <button class="carousel-btn next" (click)="nextImage()">›</button>
+  </div>
+  
+  <div class="carousel-indicators">
+    @for (image of images; track $index) {
+      <span 
+        class="indicator" 
+        [class.active]="currentIndex === $index"
+        (click)="goToImage($index)">
+      </span>
+    }
+  </div>
+</div>

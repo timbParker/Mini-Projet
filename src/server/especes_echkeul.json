@@ -1,0 +1,119 @@
+{
+  "services": [
+    {
+      "id": "3",
+      "nom": "Randonnée Aventure",
+      "duree": "5 heures",
+      "description": "Pour les plus sportifs ! Montée au Djebel Ichkeul avec vue panoramique exceptionnelle sur le parc et le lac.",
+      "prix": 35
+    },
+    {
+      "id": "4",
+      "nom": "Observation Ornithologique",
+      "duree": "4 heures",
+      "description": "Session spéciale pour les passionnés d'oiseaux. Jumelles fournies. Meilleure période : octobre à mars.",
+      "prix": 40
+    },
+    {
+      "id": "5",
+      "nom": "Visite Photographique",
+      "duree": "3 heures",
+      "description": "Accompagnement aux meilleurs spots photos du parc. Conseils techniques inclus pour capturer la beauté d'Ichkeul.",
+      "prix": 30
+    },
+    {
+      "id": "15",
+      "nom": "Randonnée au coucher de soleil",
+      "duree": "3 heures",
+      "description": "Regarder le soleil avec une belle vue sure le lac de ichkeul",
+      "prix": 30
+    },
+    {
+      "id": "13",
+      "nom": "VTT",
+      "duree": "4 heures",
+      "description": "qgfgsghdfghxfhxcfnb",
+      "prix": 80
+    }
+  ],
+  "admins": [
+    {
+      "id": "1",
+      "username": "admin1",
+      "password": "password123"
+    }
+  ],
+  "especes": [
+    {
+      "id": "1",
+      "nom": "Flamant rose",
+      "type": "Oiseau",
+      "statut": "Commun",
+      "description": "Grand oiseau au plumage rose, présent en grand nombre sur le lac Ichkeul où il se nourrit de petits crustacés et d'algues.",
+      "img": "flamant_rose_aurelien_audevard.jpg",
+      "dateDecouverte": "1980-05-15",
+      "dernierObservation": "2024-11-20"
+    },
+    {
+      "id": "2",
+      "nom": "Canard souchet",
+      "type": "Oiseau",
+      "statut": "Commun",
+      "description": "Oiseau migrateur au large bec en spatule, fréquentant les eaux peu profondes du lac pendant l'hiver.",
+      "img": "images.jpg",
+      "dateDecouverte": "1982-03-10",
+      "dernierObservation": "2024-11-18"
+    },
+    {
+      "id": "3",
+      "nom": "Loutre d'Europe",
+      "type": "Mammifère",
+      "statut": "Rare",
+      "description": "Mammifère semi-aquatique discret, indicateur de la bonne qualité de l'eau et des zones humides du parc.",
+      "img": "Loutre_des_pyrenees_baronnies_2004.jpg",
+      "dateDecouverte": "1985-07-22",
+      "dernierObservation": "2024-10-05"
+    },
+    {
+      "id": "4",
+      "nom": "Anguille européenne",
+      "type": "Poisson",
+      "statut": "Menacé",
+      "description": "Poisson migrateur vivant dans les eaux douces du lac avant de rejoindre l'océan Atlantique pour se reproduire.",
+      "img": "Anguilla_anguilla.jpg",
+      "dateDecouverte": "1978-11-30",
+      "dernierObservation": "2024-09-12"
+    },
+    {
+      "id": "5",
+      "nom": "Cygne tuberculé",
+      "type": "Oiseau",
+      "statut": "Rare",
+      "description": "Grand oiseau blanc au long cou, souvent observé glissant sur les eaux calmes du lac ou des marais.",
+      "img": "Lord_Biro_-_Swan_1_(by-sa).jpg",
+      "dateDecouverte": "1990-01-08",
+      "dernierObservation": "2024-11-15"
+    },
+    {
+      "id": "6",
+      "nom": "Joncs maritimes",
+      "type": "Plante",
+      "statut": "Commun",
+      "description": "Plante typique des zones humides salées, participant à la stabilisation des berges et à la filtration de l'eau.",
+      "img": "images (1).jpg",
+      "dateDecouverte": "1975-06-20",
+      "dernierObservation": "2024-11-22"
+    },
+    {
+      "id": "7",
+      "nom": "Buffle d'eau",
+      "type": "Mammifère",
+      "statut": "Commun",
+      "description": "Mammifère domestique emblématique du parc, utilisé traditionnellement pour les travaux agricoles et pâturant dans les zones humides.",
+      "img": "Buffle.jpg",
+      "dateDecouverte": "1970-02-14",
+      "dernierObservation": "2024-11-23"
+    }
+  ],
+  "reservatiosn": []
+}

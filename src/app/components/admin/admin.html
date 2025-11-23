@@ -1,0 +1,29 @@
+<span><img src="panoramique-ichkel-1-1-1024x431.jpg" alt=""></span>
+
+<div class="login-container">
+  <h2>Connexion</h2>
+  
+  @if(errorMessage) {
+    <div class="error-message">{{ errorMessage }}</div>
+  }
+  
+  <form [formGroup]="loginForm" (ngSubmit)="login()" >
+    <div class="form-group">
+      <label for="username">Nom d'utilisateur :</label>
+      <input 
+        type="text" 
+        id="username" 
+        formControlName="username">
+    </div>
+    
+    <div class="form-group">
+      <label for="password">Mot de passe :</label>
+      <input 
+        type="password" 
+        id="password" 
+        formControlName="password">
+    </div>
+    
+    <button type="submit" [disabled]="loginForm.invalid">Se connecter</button>
+  </form>
+</div>
